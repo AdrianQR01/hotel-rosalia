@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería de fotos · Hotel Rosalía de Castro</title>
+  <meta name="description" content="Fotos del Hotel Rosalía de Castro: fachada, jardines con piscina, habitaciones, comedor, terraza, biblioteca y desayunos.">
+  <meta name="theme-color" content="#f5ecdd">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 28'%3E%3Cpath d='M16 26C4 18 1 11 4 6c3-5 10-4 12 2 2-6 9-7 12-2 3 5 0 12-12 20z' fill='%23a47c3b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Italianno&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-fotos">
+
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- Ornamentos reutilizables -->
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <path id="leaf" d="M0 0 C -9 -12, -8 -28, 0 -40 C 8 -28, 9 -12, 0 0 Z"/>
+    </defs>
+    <symbol id="sprig" viewBox="-10 -10 280 190">
+      <path d="M8 158 C 70 140, 140 100, 248 22" fill="none" stroke="#6b7654" stroke-width="1.8" stroke-linecap="round"/>
+      <use href="#leaf" fill="#74805a" transform="translate(37 144) rotate(-80) scale(1.05)"/>
+      <use href="#leaf" fill="#8b9570" transform="translate(58 134) rotate(20) scale(1)"/>
+      <use href="#leaf" fill="#74805a" transform="translate(84 122) rotate(-76) scale(1.05)"/>
+      <use href="#leaf" fill="#8b9570" transform="translate(104 112) rotate(16) scale(.98)"/>
+      <use href="#leaf" fill="#74805a" transform="translate(128 100) rotate(-74) scale(1)"/>
+      <use href="#leaf" fill="#8b9570" transform="translate(150 88) rotate(18) scale(.92)"/>
+      <use href="#leaf" fill="#74805a" transform="translate(172 76) rotate(-70) scale(.95)"/>
+      <use href="#leaf" fill="#8b9570" transform="translate(194 63) rotate(22) scale(.85)"/>
+      <use href="#leaf" fill="#74805a" transform="translate(214 50) rotate(-66) scale(.85)"/>
+      <use href="#leaf" fill="#8b9570" transform="translate(234 38) rotate(28) scale(.75)"/>
+      <g fill="#c9a96e">
+        <circle cx="244" cy="58" r="3.2"/>
+        <circle cx="250" cy="46" r="2.4"/>
+        <circle cx="230" cy="64" r="2.6"/>
+        <circle cx="240" cy="28" r="2.3"/>
+        <circle cx="220" cy="38" r="2"/>
+      </g>
+    </symbol>
+    <symbol id="lotus" viewBox="0 0 140 84">
+      <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M70 74 C 54 52, 54 24, 70 6 C 86 24, 86 52, 70 74 Z"/>
+        <path d="M70 74 C 46 62, 36 40, 40 18 C 60 30, 70 52, 70 74 Z"/>
+        <path d="M70 74 C 94 62, 104 40, 100 18 C 80 30, 70 52, 70 74 Z"/>
+        <path d="M70 74 C 40 74, 18 62, 6 42 C 30 44, 54 54, 70 74 Z"/>
+        <path d="M70 74 C 100 74, 122 62, 134 42 C 110 44, 86 54, 70 74 Z"/>
+        <path d="M70 77 C 50 81, 28 79, 14 71 M70 77 C 90 81, 112 79, 126 71" opacity=".75"/>
+      </g>
+    </symbol>
+    <symbol id="heart" viewBox="0 0 32 28">
+      <path d="M16 26 C 4 18, 1 11, 4 6 C 7 1, 14 2, 16 8 C 18 2, 25 1, 28 6 C 31 11, 28 18, 16 26 Z" fill="none" stroke="currentColor" stroke-width="1.7"/>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 24 24">
+      <path d="M12 0 C 13 8, 16 11, 24 12 C 16 13, 13 16, 12 24 C 11 16, 8 13, 0 12 C 8 11, 11 8, 12 0 Z" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <!-- ===== Cabecera ===== -->
+  <header class="site-header scrolled" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Hotel Rosalía de Castro — inicio">
+        <span class="brand-script">Hotel</span>
+        <span class="brand-name">Rosalía de Castro</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="index.html#hotel">El hotel</a>
+        <a href="index.html#carta">Carta</a>
+        <a href="index.html#actividades">Actividades</a>
+        <a href="index.html#resenas">Reseñas</a>
+        <a href="fotos.html" class="active" aria-current="page">Fotos</a>
+        <a class="btn btn-gold nav-cta" href="index.html#reservar">Reservar estancia</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ===== Cabecera de página ===== -->
+    <section class="page-hero">
+      <svg class="botanical-bg l" viewBox="-10 -10 280 190" aria-hidden="true"><use href="#sprig"/></svg>
+      <svg class="botanical-bg r" viewBox="-10 -10 280 190" aria-hidden="true"><use href="#sprig"/></svg>
+      <div class="wrap narrow">
+        <svg class="lotus reveal" viewBox="0 0 140 84" aria-hidden="true"><use href="#lotus"/></svg>
+        <h1 class="script-title reveal" style="--d:.08s">Galería</h1>
+        <div class="divider reveal" style="--d:.14s" aria-hidden="true">
+          <svg viewBox="0 0 32 28"><use href="#heart"/></svg>
+        </div>
+        <p class="lead reveal" style="--d:.2s">
+          Rincones que enamoran. Así es el Hotel Rosalía de Castro en cada estación del año.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Galería ===== -->
+    <section class="section gallery-section" aria-label="Fotos del hotel">
+      <div class="wrap">
+        <div class="chips gallery-filters reveal" role="group" aria-label="Filtrar fotos">
+          <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">Todas</button>
+          <button class="chip" type="button" data-filter="exteriores" aria-pressed="false">Exteriores</button>
+          <button class="chip" type="button" data-filter="habitaciones" aria-pressed="false">Habitaciones</button>
+          <button class="chip" type="button" data-filter="gastronomia" aria-pressed="false">Gastronomía</button>
+          <button class="chip" type="button" data-filter="salones" aria-pressed="false">Salones</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="g-card reveal" data-cat="exteriores" data-src="assets/fotos/exterior.jpg" data-caption="La fachada del pazo al atardecer">
+            <img src="assets/fotos/exterior.jpg" alt="Fachada de piedra del hotel al atardecer, con olivos y camino de piedra" loading="lazy">
+            <span class="g-zoom" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21M11 8v6M8 11h6"/></svg>
+            </span>
+            <figcaption>
+              <span class="g-cat">Exteriores</span>
+              <h3>La fachada al atardecer</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="g-card tall reveal" data-cat="gastronomia" data-src="assets/fotos/desayuno.jpg" data-caption="Desayuno de la casa en el comedor">
+            <img src="assets/fotos/desayuno.jpg" alt="Mesa de desayuno con café, bizcocho, yogur con frutos rojos y zumo" loading="lazy">
+            <span class="g-zoom" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21M11 8v6M8 11h6"/></svg>
+            </span>
+            <figcaption>
+              <span class="g-cat">Gastronomía</span>
+              <h3>Desayuno de la casa</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="g-card reveal" data-cat="habitaciones" data-src="assets/fotos/habitacion.jpg" data-caption="Habitación con muros de piedra y vistas al jardín">
+            <img src="assets/fotos/habitacion.jpg" alt="Habitación doble con cama de madera tallada, ropa de cama blanca y muros de piedra" loading="lazy">
+            <span class="g-zoom" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21M11 8v6M8 11h6"/></svg>
+            </span>
+            <figcaption>
+              <span class="g-cat">Habitaciones</span>
+              <h3>Doble clásica</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="g-card tall reveal" data-cat="exteriores" data-src="assets/fotos/piscina.jpg" data-caption="Los jardines y la piscina al caer la noche">
+            <img src="assets/fotos/piscina.jpg" alt="Piscina exterior iluminada por farolillos entre olivos y césped al anochecer" loading="lazy">
+            <span class="g-zoom" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21M11 8v6M8 11h6"/></svg>
+            </span>
+            <figcaption>
+              <span class="g-cat">Exteriores</span>
+              <h3>Jardines y piscina</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="g-card reveal" data-cat="gastronomia" data-src="assets/fotos/comedor.jpg" data-caption="El comedor del pazo, con bóvedas de piedra y lámparas de araña">
+            <img src="assets/fotos/comedor.jpg" alt="Comedor con mesas redondas vestidas con mantel blanco, velas y lámparas de araña bajo bóvedas de piedra" loading="lazy">
+            <span class="g-zoom" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21M11 8v6M8 11h6"/></svg>
+            </span>
+            <figcaption>
+              <span class="g-cat">Gastronomía</span>
+              <h3>El comedor</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="g-card reveal" data-cat="exteriores" data-src="assets/fotos/terraza.jpg" data-caption="La terraza al atardecer, con vistas al valle">
+            <img src="assets/fotos/terraza.jpg" alt="Terraza de piedra con sillas de forja y olivos en macetas con vistas a las colinas al atardecer" loading="lazy">
+            <span class="g-zoom" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21M11 8v6M8 11h6"/></svg>
+            </span>
+            <figcaption>
+              <span class="g-cat">Exteriores</span>
+              <h3>La terraza</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="g-card tall reveal" data-cat="salones" data-src="assets/fotos/biblioteca.jpg" data-caption="La biblioteca, con chimenea encendida todo el año">
+            <img src="assets/fotos/biblioteca.jpg" alt="Salón biblioteca con chimenea encendida, sofá crema, estanterías y flores secas" loading="lazy">
+            <span class="g-zoom" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21M11 8v6M8 11h6"/></svg>
+            </span>
+            <figcaption>
+              <span class="g-cat">Salones</span>
+              <h3>La biblioteca</h3>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="gallery-cta reveal">
+          <p class="eyebrow" style="justify-content:center;margin-bottom:8px">Te esperamos</p>
+          <h2 class="script-title">¿Te quedas con nosotros?</h2>
+          <p>Reserva tu estancia y descubre el pazo en persona. Las fotos se quedan cortas.</p>
+          <a class="btn btn-gold" href="index.html#reservar">Reservar estancia</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pie ===== -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Hotel Rosalía de Castro — inicio">
+          <span class="brand-script">Hotel</span>
+          <span class="brand-name">Rosalía de Castro</span>
+        </a>
+        <p>Un pazo gallego entre olivos para desconectar, disfrutar y sorprenderte.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Dónde estamos</h4>
+        <ul>
+          <li>Lugar de San Martiño, 12</li>
+          <li>36630 Cambados · Pontevedra</li>
+          <li>Galicia · España</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:+34986000000">+34 986 000 000</a></li>
+          <li><a href="mailto:hola@hotelrosaliadecastro.com">hola@hotelrosaliadecastro.com</a></li>
+          <li>Recepción 24 horas</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Horarios</h4>
+        <ul>
+          <li>Entrada: desde las 15:00</li>
+          <li>Salida: hasta las 12:00</li>
+          <li>Restaurante: 13:00–15:30 · 20:30–22:30</li>
+          <li><a href="index.html#carta">Carta del restaurante</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="wrap">© 2026 Hotel Rosalía de Castro · Hecho con <span class="heart">♥</span> en Galicia</div>
+    </div>
+  </footer>
+
+  <!-- ===== Visor de fotos ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de fotos" hidden>
+    <button class="lb-btn lb-close" type="button" aria-label="Cerrar visor">×</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Foto anterior">‹</button>
+    <button class="lb-btn lb-next" type="button" aria-label="Foto siguiente">›</button>
+    <figure class="lb-figure">
+      <img id="lbImg" src="" alt="">
+      <figcaption>
+        <span class="lb-caption" id="lbCaption"></span>
+        <span class="lb-count" id="lbCount"></span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

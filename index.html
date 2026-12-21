@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Rosalía de Castro · Pazo boutique en las Rías Baixas</title>
+  <meta name="description" content="Hotel Rosalía de Castro: pazo gallego del siglo XVIII entre olivos. Carta de temporada, itinerario de actividades, reserva de estancia, reseñas y galería de fotos.">
+  <meta name="theme-color" content="#f5ecdd">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 28'%3E%3Cpath d='M16 26C4 18 1 11 4 6c3-5 10-4 12 2 2-6 9-7 12-2 3 5 0 12-12 20z' fill='%23a47c3b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Italianno&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-home">
+
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- Ornamentos reutilizables -->
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <path id="leaf" d="M0 0 C -9 -12, -8 -28, 0 -40 C 8 -28, 9 -12, 0 0 Z"/>
+    </defs>
+    <symbol id="sprig" viewBox="-10 -10 280 190">
+      <path d="M8 158 C 70 140, 140 100, 248 22" fill="none" stroke="#6b7654" stroke-width="1.8" stroke-linecap="round"/>
+      <use href="#leaf" fill="#74805a" transform="translate(37 144) rotate(-80) scale(1.05)"/>
+      <use href="#leaf" fill="#8b9570" transform="translate(58 134) rotate(20) scale(1)"/>
+      <use href="#leaf" fill="#74805a" transform="translate(84 122) rotate(-76) scale(1.05)"/>
+      <use href="#leaf" fill="#8b9570" transform="translate(104 112) rotate(16) scale(.98)"/>
+      <use href="#leaf" fill="#74805a" transform="translate(128 100) rotate(-74) scale(1)"/>
+      <use href="#leaf" fill="#8b9570" transform="translate(150 88) rotate(18) scale(.92)"/>
+      <use href="#leaf" fill="#74805a" transform="translate(172 76) rotate(-70) scale(.95)"/>
+      <use href="#leaf" fill="#8b9570" transform="translate(194 63) rotate(22) scale(.85)"/>
+      <use href="#leaf" fill="#74805a" transform="translate(214 50) rotate(-66) scale(.85)"/>
+      <use href="#leaf" fill="#8b9570" transform="translate(234 38) rotate(28) scale(.75)"/>
+      <g fill="#c9a96e">
+        <circle cx="244" cy="58" r="3.2"/>
+        <circle cx="250" cy="46" r="2.4"/>
+        <circle cx="230" cy="64" r="2.6"/>
+        <circle cx="240" cy="28" r="2.3"/>
+        <circle cx="220" cy="38" r="2"/>
+      </g>
+    </symbol>
+    <symbol id="lotus" viewBox="0 0 140 84">
+      <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M70 74 C 54 52, 54 24, 70 6 C 86 24, 86 52, 70 74 Z"/>
+        <path d="M70 74 C 46 62, 36 40, 40 18 C 60 30, 70 52, 70 74 Z"/>
+        <path d="M70 74 C 94 62, 104 40, 100 18 C 80 30, 70 52, 70 74 Z"/>
+        <path d="M70 74 C 40 74, 18 62, 6 42 C 30 44, 54 54, 70 74 Z"/>
+        <path d="M70 74 C 100 74, 122 62, 134 42 C 110 44, 86 54, 70 74 Z"/>
+        <path d="M70 77 C 50 81, 28 79, 14 71 M70 77 C 90 81, 112 79, 126 71" opacity=".75"/>
+      </g>
+    </symbol>
+    <symbol id="heart" viewBox="0 0 32 28">
+      <path d="M16 26 C 4 18, 1 11, 4 6 C 7 1, 14 2, 16 8 C 18 2, 25 1, 28 6 C 31 11, 28 18, 16 26 Z" fill="none" stroke="currentColor" stroke-width="1.7"/>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 24 24">
+      <path d="M12 0 C 13 8, 16 11, 24 12 C 16 13, 13 16, 12 24 C 11 16, 8 13, 0 12 C 8 11, 11 8, 12 0 Z" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <!-- ===== Cabecera ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Hotel Rosalía de Castro — inicio">
+        <span class="brand-script">Hotel</span>
+        <span class="brand-name">Rosalía de Castro</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#hotel">El hotel</a>
+        <a href="#carta">Carta</a>
+        <a href="#actividades">Actividades</a>
+        <a href="#resenas">Reseñas</a>
+        <a href="fotos.html">Fotos</a>
+        <a class="btn btn-gold nav-cta" href="#reservar">Reservar estancia</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg">
+        <img src="assets/fotos/exterior.jpg" alt="Fachada del Hotel Rosalía de Castro al atardecer, entre olivos">
+      </div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="hero-frame" aria-hidden="true">
+        <svg class="sprig tl" viewBox="-10 -10 280 190"><use href="#sprig"/></svg>
+        <svg class="sprig tr" viewBox="-10 -10 280 190"><use href="#sprig"/></svg>
+        <svg class="sprig bl" viewBox="-10 -10 280 190"><use href="#sprig"/></svg>
+        <svg class="sprig br" viewBox="-10 -10 280 190"><use href="#sprig"/></svg>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-lotus" style="--d:.15s" aria-hidden="true">
+          <svg class="lotus" viewBox="0 0 140 84"><use href="#lotus"/></svg>
+        </div>
+        <p class="hero-kicker" style="--d:.3s">Desconecta · Disfruta · Sorpréndete</p>
+        <h1 class="hero-title" style="--d:.45s">
+          <span class="hero-hotel">Hotel</span>
+          <span class="hero-script">Rosalía <em>de</em> Castro</span>
+        </h1>
+        <p class="hero-sub" style="--d:.65s">Un pazo gallego del siglo XVIII entre olivos, jardines y silencio, a un paso de las Rías Baixas.</p>
+        <div class="hero-actions" style="--d:.85s">
+          <a class="btn btn-gold" href="#reservar">Reservar estancia</a>
+          <a class="btn btn-ghost-light" href="#carta">Ver la carta</a>
+        </div>
+      </div>
+
+      <a class="hero-scroll" href="#hotel" aria-label="Bajar a la bienvenida">
+        <span>Descubre el hotel</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ===== Bienvenida + cifras ===== -->
+    <section class="section welcome" id="hotel">
+      <div class="wrap narrow center">
+        <div class="divider reveal" aria-hidden="true">
+          <svg viewBox="0 0 32 28"><use href="#heart"/></svg>
+        </div>
+        <h2 class="script-title reveal" style="--d:.08s">Bienvenidos</h2>
+        <div class="divider reveal" style="--d:.12s" aria-hidden="true">
+          <svg width="12" height="12" viewBox="0 0 24 24"><use href="#spark"/></svg>
+        </div>
+        <p class="lead reveal" style="--d:.18s">
+          Gracias por elegirnos. Aquí el tiempo va más despacio: se desayuna sin prisa, se cena con calma
+          y se duerme como antes. Esperamos que disfrute de su estancia.
+        </p>
+      </div>
+
+      <div class="wrap">
+        <div class="stats reveal" style="--d:.1s">
+          <div class="stat">
+            <span class="stat-num"><span data-count="14">0</span></span>
+            <span class="stat-label">Habitaciones únicas</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num"><span data-count="3">0</span><span class="suffix">ha</span></span>
+            <span class="stat-label">De jardines y olivos</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num"><span data-count="1789">0</span></span>
+            <span class="stat-label">Origen del pazo</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num"><span data-count="4.9" data-decimals="1">0</span><span class="suffix">/5</span></span>
+            <span class="stat-label">Valoración de huéspedes</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== El hotel ===== -->
+    <section class="section" aria-labelledby="hotel-title">
+      <div class="wrap split">
+        <figure class="split-media reveal-left">
+          <img src="assets/fotos/terraza.jpg" alt="Terraza del hotel con vistas a las colinas al atardecer" loading="lazy">
+          <figcaption class="media-tag">La terraza al atardecer</figcaption>
+        </figure>
+        <div class="split-text reveal-right" style="--d:.1s">
+          <p class="eyebrow">El hotel</p>
+          <h2 class="section-title" id="hotel-title">Una casa con historia,<br><em>un descanso sin prisa</em></h2>
+          <p>
+            El Hotel Rosalía de Castro ocupa un antiguo pazo de labranza rehabilitado con cariño: muros de piedra,
+            vigas de madera, suelo de castaño y luz de campo en cada ventana.
+          </p>
+          <p>
+            Entre viñedos y olivos, a diez minutos de la costa, hemos creado un refugio para viajeros que buscan
+            buena mesa, planes tranquilos y una cama de verdad.
+          </p>
+          <ul class="features">
+            <li><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><use href="#spark"/></svg><span>Habitaciones con vistas al jardín o al valle</span></li>
+            <li><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><use href="#spark"/></svg><span>Restaurante de temporada con producto local</span></li>
+            <li><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><use href="#spark"/></svg><span>Piscina exterior, spa y sauna</span></li>
+            <li><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><use href="#spark"/></svg><span>Actividades guiadas todas las semanas</span></li>
+          </ul>
+          <a class="btn btn-outline" href="fotos.html">Ver galería de fotos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Carta ===== -->
+    <section class="section carta-section" id="carta" aria-labelledby="carta-title">
+      <svg class="botanical-bg tl" viewBox="-10 -10 280 190" aria-hidden="true"><use href="#sprig"/></svg>
+      <svg class="botanical-bg br" viewBox="-10 -10 280 190" aria-hidden="true"><use href="#sprig"/></svg>
+      <div class="wrap">
+        <header class="section-head center reveal">
+          <p class="eyebrow">Restaurante</p>
+          <h2 class="section-title" id="carta-title">La <em>carta</em></h2>
+          <p class="section-desc">
+            Comida y cena comparten la misma carta. Cocina de temporada, hecha al momento,
+            para comer a mediodía o cenar con calma.
+          </p>
+        </header>
+
+        <div class="menu-card reveal" style="--d:.1s">
+          <svg class="sprig tl" viewBox="-10 -10 280 190" aria-hidden="true"><use href="#sprig"/></svg>
+          <svg class="sprig tr" viewBox="-10 -10 280 190" aria-hidden="true"><use href="#sprig"/></svg>
+          <svg class="sprig bl" viewBox="-10 -10 280 190" aria-hidden="true"><use href="#sprig"/></svg>
+          <svg class="sprig br" viewBox="-10 -10 280 190" aria-hidden="true"><use href="#sprig"/></svg>
+
+          <div class="menu-head">
+            <svg class="lotus" viewBox="0 0 140 84" aria-hidden="true"><use href="#lotus"/></svg>
+            <h3 class="menu-hotel">Hotel Rosalía de Castro</h3>
+            <p class="menu-kicker">Carta de temporada</p>
+            <p class="menu-note">Misma carta para comida y cena · 13:00–15:30 y 20:30–22:30</p>
+          </div>
+
+          <div class="chips menu-chips" role="group" aria-label="Filtrar la carta">
+            <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">Todo</button>
+            <button class="chip" type="button" data-filter="entrantes" aria-pressed="false">Entrantes</button>
+            <button class="chip" type="button" data-filter="principales" aria-pressed="false">Principales</button>
+            <button class="chip" type="button" data-filter="postres" aria-pressed="false">Postres</button>
+            <button class="chip" type="button" data-filter="bebidas" aria-pressed="false">Bebidas</button>
+          </div>
+
+          <div class="menu-body" id="menuBody">
+            <div class="menu-cat" data-cat="entrantes">
+              <div class="cat-ribbon"><span>Entrantes · Para compartir</span></div>
+              <ul class="dish-list">
+                <li class="dish">
+                  <div class="dish-info"><h4>Nuggets de pollo</h4><p>con salsa BBQ.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">8,50 €</span>
+                </li>
+                <li class="dish">
+                  <div class="dish-info"><h4>Croquetas</h4><p>cremosas tradicionales.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">9,00 €</span>
+                </li>
+                <li class="dish">
+                  <div class="dish-info"><h4>Hummus con picos</h4><p>cremoso, con aceite de oliva virgen extra.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">7,50 €</span>
+                </li>
+                <li class="dish">
+                  <div class="dish-info"><h4>Tostas de salmón ahumado y aguacate</h4><p>sobre pan de masa madre.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">11,00 €</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="menu-cat" data-cat="principales">
+              <div class="cat-ribbon"><span>Platos principales</span></div>
+              <ul class="dish-list">
+                <li class="dish">
+                  <div class="dish-info"><h4>Ñoquis</h4><p>con salsa cremosa y parmesano.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">16,00 €</span>
+                </li>
+                <li class="dish">
+                  <div class="dish-info"><h4>Arroz al pesto con huevo frito</h4><p>acabado con lascas de parmesano.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">15,50 €</span>
+                </li>
+                <li class="dish">
+                  <div class="dish-info"><h4>Risotto de champiñones y parmesano</h4><p>cremoso, con champiñones de temporada.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">17,00 €</span>
+                </li>
+                <li class="dish">
+                  <div class="dish-info"><h4>Lubina al horno</h4><p>con verduras de temporada y aceite de hierbas.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">22,00 €</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="menu-cat" data-cat="postres">
+              <div class="cat-ribbon"><span>Postres</span></div>
+              <ul class="dish-list">
+                <li class="dish">
+                  <div class="dish-info"><h4>Yogur</h4><p>con frutos rojos y miel de la casa.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">5,00 €</span>
+                </li>
+                <li class="dish">
+                  <div class="dish-info"><h4>Fruta de temporada</h4><p>fresca, cortada al momento.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">4,50 €</span>
+                </li>
+                <li class="dish">
+                  <div class="dish-info"><h4>Tarta de queso casera</h4><p>al horno, con mermelada de arándanos.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">6,00 €</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="menu-cat" data-cat="bebidas-calientes">
+              <div class="cat-ribbon"><span>Bebidas calientes</span></div>
+              <ul class="dish-list">
+                <li class="dish">
+                  <div class="dish-info"><h4>Café</h4><p>solo, cortado o con leche.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">2,00 €</span>
+                </li>
+                <li class="dish">
+                  <div class="dish-info"><h4>Infusiones</h4><p>manzanilla, menta, tila o rooibos.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">2,50 €</span>
+                </li>
+                <li class="dish">
+                  <div class="dish-info"><h4>Chocolate caliente</h4><p>espeso, con nata opcional.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">3,50 €</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="menu-cat" data-cat="bebidas-frias">
+              <div class="cat-ribbon"><span>Bebidas frías</span></div>
+              <ul class="dish-list">
+                <li class="dish">
+                  <div class="dish-info"><h4>Agua mineral</h4><p>con o sin gas.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">2,00 €</span>
+                </li>
+                <li class="dish">
+                  <div class="dish-info"><h4>Refrescos</h4><p>variedad de sabores.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">2,80 €</span>
+                </li>
+                <li class="dish">
+                  <div class="dish-info"><h4>Vino de la casa</h4><p>copa de albariño o tinto de la tierra.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">3,50 €</span>
+                </li>
+                <li class="dish">
+                  <div class="dish-info"><h4>Cerveza artesana gallega</h4><p>rubia o tostada.</p></div>
+                  <span class="dish-dots" aria-hidden="true"></span><span class="price">4,00 €</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="menu-quote">«No hay horarios para disfrutar de algo rico»</p>
+          <p class="menu-foot">Avisa de alergias o intolerancias. Tenemos opciones sin gluten y vegetarianas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Actividades ===== -->
+    <section class="section" id="actividades" aria-labelledby="act-title">
+      <div class="wrap">
+        <header class="section-head center reveal">
+          <p class="eyebrow">Cada semana</p>
+          <h2 class="section-title" id="act-title">Itinerario de <em>actividades</em></h2>
+          <p class="section-desc">
+            Planes para todos los gustos, de la mañana a la noche. Elige un día y descubre qué pasa en el hotel.
+          </p>
+        </header>
+
+        <div class="chips day-chips reveal" role="group" aria-label="Elegir día de la semana">
+          <button class="chip" type="button" data-day="lunes" aria-pressed="false">Lun</button>
+          <button class="chip" type="button" data-day="martes" aria-pressed="false">Mar</button>
+          <button class="chip" type="button" data-day="miercoles" aria-pressed="false">Mié</button>
+          <button class="chip" type="button" data-day="jueves" aria-pressed="false">Jue</button>
+          <button class="chip" type="button" data-day="viernes" aria-pressed="false">Vie</button>
+          <button class="chip" type="button" data-day="sabado" aria-pressed="false">Sáb</button>
+          <button class="chip" type="button" data-day="domingo" aria-pressed="false">Dom</button>
+        </div>
+
+        <div class="timeline-wrap reveal" style="--d:.1s">
+          <div class="day-head">
+            <h3 id="dayTitle">Hoy</h3>
+            <p id="daySub">Actividades</p>
+          </div>
+          <ol class="timeline" id="timeline" aria-live="polite"></ol>
+        </div>
+
+        <p class="activities-note reveal">
+          ¿Te apetece apuntarte a alguna? Indícalo en el <a href="#reservar">formulario de reserva</a> y lo preparamos.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Reservar ===== -->
+    <section class="section reserva-section" id="reservar" aria-labelledby="res-title">
+      <div class="wrap">
+        <header class="section-head center reveal">
+          <p class="eyebrow">Tu escapada</p>
+          <h2 class="section-title" id="res-title">Reserva tu <em>estancia</em></h2>
+          <p class="section-desc">
+            Elige fechas, habitación y extras. Calculamos el total al momento y te confirmamos
+            la disponibilidad en menos de 24 horas.
+          </p>
+        </header>
+
+        <div class="booking reveal" style="--d:.1s">
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="field">
+              <label for="entrada">Entrada</label>
+              <input type="date" id="entrada" name="entrada" autocomplete="off">
+              <small class="field-error" aria-live="polite"></small>
+            </div>
+            <div class="field">
+              <label for="salida">Salida</label>
+              <input type="date" id="salida" name="salida" autocomplete="off">
+              <small class="field-error" aria-live="polite"></small>
+            </div>
+            <div class="field">
+              <label for="adultos">Adultos</label>
+              <select id="adultos" name="adultos">
+                <option value="1">1 adulto</option>
+                <option value="2" selected>2 adultos</option>
+                <option value="3">3 adultos</option>
+                <option value="4">4 adultos</option>
+                <option value="5">5 adultos</option>
+                <option value="6">6 adultos</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ninos">Niños</label>
+              <select id="ninos" name="ninos">
+                <option value="0" selected>Sin niños</option>
+                <option value="1">1 niño</option>
+                <option value="2">2 niños</option>
+                <option value="3">3 niños</option>
+                <option value="4">4 niños</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="habitacion">Tipo de habitación</label>
+              <select id="habitacion" name="habitacion">
+                <option value="clasica" data-price="145" data-name="Doble clásica">Doble clásica · 145 €/noche</option>
+                <option value="superior" data-price="185" data-name="Superior jardín">Superior jardín · 185 €/noche</option>
+                <option value="suite" data-price="260" data-name="Suite Rosalía">Suite Rosalía · 260 €/noche</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="nombre">Nombre y apellidos</label>
+              <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Ada Nogueira">
+              <small class="field-error" aria-live="polite"></small>
+            </div>
+            <div class="field">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="tu@correo.com">
+              <small class="field-error" aria-live="polite"></small>
+            </div>
+            <div class="field">
+              <label for="telefono">Teléfono (opcional)</label>
+              <input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="+34 600 000 000">
+              <small class="field-error" aria-live="polite"></small>
+            </div>
+
+            <fieldset class="extras">
+              <legend>Extras opcionales</legend>
+              <label class="check">
+                <input type="checkbox" name="extra" data-price="18" data-unit="persona-noche" data-label="Desayuno buffet">
+                <span>Desayuno buffet</span>
+                <span class="check-price">18 € · pers./noche</span>
+              </label>
+              <label class="check">
+                <input type="checkbox" name="extra" data-price="32" data-unit="persona-noche" data-label="Cena de temporada">
+                <span>Cena de temporada</span>
+                <span class="check-price">32 € · pers./noche</span>
+              </label>
+              <label class="check">
+                <input type="checkbox" name="extra" data-price="15" data-unit="persona" data-label="Spa y sauna">
+                <span>Spa y sauna</span>
+                <span class="check-price">15 € · pers./estancia</span>
+              </label>
+              <label class="check">
+                <input type="checkbox" name="extra" data-price="10" data-unit="noche" data-label="Parking privado">
+                <span>Parking privado</span>
+                <span class="check-price">10 € · noche</span>
+              </label>
+            </fieldset>
+
+            <div class="field full">
+              <label for="mensaje">¿Algo que debamos saber? (opcional)</label>
+              <textarea id="mensaje" name="mensaje" rows="2" placeholder="Alergias, celebración especial, llegada tarde…"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold booking-submit">Solicitar reserva</button>
+          </form>
+
+          <aside class="booking-summary" id="bookingSummary" aria-live="polite" aria-label="Resumen de tu estancia">
+            <p class="sum-eyebrow">Tu estancia</p>
+            <h3 class="sum-title" id="sumRoom">Doble clásica</h3>
+            <p class="sum-dates" id="sumDates">Elige tus fechas para ver el precio</p>
+            <ul class="sum-lines" id="sumLines">
+              <li class="sum-empty">Sin fechas seleccionadas todavía.</li>
+            </ul>
+            <div class="sum-total">
+              <span>Total estimado</span>
+              <strong id="sumTotal">0 €</strong>
+            </div>
+            <p class="sum-note">Impuestos incluidos. Sin cargo ahora. Te confirmamos por correo.</p>
+          </aside>
+
+          <div class="booking-success" id="bookingSuccess" hidden>
+            <div class="success-icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>
+            </div>
+            <h3>¡Solicitud recibida!</h3>
+            <p>Gracias por elegirnos. Te escribiremos en menos de 24 horas para confirmar la disponibilidad y los últimos detalles.</p>
+            <p class="success-ref" id="successRef"></p>
+            <ul class="success-card" id="successList"></ul>
+            <button class="btn btn-outline" id="bookingAgain" type="button">Hacer otra reserva</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Reseñas ===== -->
+    <section class="section" id="resenas" aria-labelledby="resenas-title">
+      <div class="wrap">
+        <header class="section-head center reveal">
+          <p class="eyebrow">Lo que dicen</p>
+          <h2 class="section-title" id="resenas-title">Reseñas de <em>huéspedes</em></h2>
+          <p class="section-desc">Cada estancia deja huella. Estas son algunas de las vuestras.</p>
+        </header>
+
+        <div class="reviews reveal" style="--d:.1s" aria-roledescription="carrusel" aria-label="Reseñas de huéspedes">
+          <div class="review-stage" id="reviewStage" aria-live="polite"></div>
+          <div class="review-controls">
+            <button class="review-arrow" id="reviewPrev" type="button" aria-label="Reseña anterior">‹</button>
+            <div class="review-dots" id="reviewDots"></div>
+            <button class="review-arrow" id="reviewNext" type="button" aria-label="Reseña siguiente">›</button>
+          </div>
+        </div>
+
+        <div class="review-form-wrap reveal" style="--d:.12s">
+          <h3>Cuéntanos tu experiencia</h3>
+          <form class="review-form" id="reviewForm" novalidate>
+            <div class="field">
+              <label for="rvNombre">Tu nombre</label>
+              <input type="text" id="rvNombre" name="rvNombre" autocomplete="name" placeholder="Nombre y apellido">
+              <small class="field-error" aria-live="polite"></small>
+            </div>
+            <div class="field">
+              <label for="rvLugar">Procedencia (opcional)</label>
+              <input type="text" id="rvLugar" name="rvLugar" placeholder="Ciudad">
+            </div>
+            <div class="field full">
+              <span class="label" id="ratingLabel">Tu valoración</span>
+              <fieldset class="rating-input" aria-labelledby="ratingLabel">
+                <input type="radio" id="star5" name="rating" value="5" checked>
+                <label for="star5" aria-label="5 estrellas">★</label>
+                <input type="radio" id="star4" name="rating" value="4">
+                <label for="star4" aria-label="4 estrellas">★</label>
+                <input type="radio" id="star3" name="rating" value="3">
+                <label for="star3" aria-label="3 estrellas">★</label>
+                <input type="radio" id="star2" name="rating" value="2">
+                <label for="star2" aria-label="2 estrellas">★</label>
+                <input type="radio" id="star1" name="rating" value="1">
+                <label for="star1" aria-label="1 estrella">★</label>
+              </fieldset>
+            </div>
+            <div class="field full">
+              <label for="rvTexto">Tu experiencia</label>
+              <textarea id="rvTexto" name="rvTexto" rows="3" placeholder="Qué te gustó más, qué te llevarías de recuerdo…"></textarea>
+              <small class="field-error" aria-live="polite"></small>
+            </div>
+            <button type="submit" class="btn btn-gold booking-submit">Publicar reseña</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pie ===== -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Hotel Rosalía de Castro — inicio">
+          <span class="brand-script">Hotel</span>
+          <span class="brand-name">Rosalía de Castro</span>
+        </a>
+        <p>Un pazo gallego entre olivos para desconectar, disfrutar y sorprenderte.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Dónde estamos</h4>
+        <ul>
+          <li>Lugar de San Martiño, 12</li>
+          <li>36630 Cambados · Pontevedra</li>
+          <li>Galicia · España</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:+34986000000">+34 986 000 000</a></li>
+          <li><a href="mailto:hola@hotelrosaliadecastro.com">hola@hotelrosaliadecastro.com</a></li>
+          <li>Recepción 24 horas</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Horarios</h4>
+        <ul>
+          <li>Entrada: desde las 15:00</li>
+          <li>Salida: hasta las 12:00</li>
+          <li>Restaurante: 13:00–15:30 · 20:30–22:30</li>
+          <li><a href="fotos.html">Galería de fotos</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="wrap">© 2026 Hotel Rosalía de Castro · Hecho con <span class="heart">♥</span> en Galicia</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
