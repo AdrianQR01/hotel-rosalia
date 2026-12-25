@@ -186,52 +186,34 @@
      Actividades — itinerario semanal
      --------------------------------------------------------- */
   const ACTIVITIES = {
-    lunes: [
-      { time: "09:00", title: "Desayuno de la casa", place: "Comedor", desc: "Buffet con producto gallego, café de especialidad y repostería casera." },
-      { time: "11:00", title: "Paseo entre viñedos", place: "Jardines", desc: "Ruta guiada por los jardines y los olivos centenarios del pazo." },
-      { time: "17:30", title: "Taller de galletas", place: "Cocina", desc: "Para los más pequeños de la casa. Después nos las comemos todos." },
-      { time: "20:30", title: "Cena de bienvenida", place: "Comedor", desc: "Menú de temporada con la carta del hotel y una copa de la casa." },
-    ],
-    martes: [
-      { time: "09:00", title: "Desayuno de la casa", place: "Comedor", desc: "Empieza el día sin prisa, con vistas al jardín." },
-      { time: "10:30", title: "Yoga en la terraza", place: "Terraza", desc: "Sesión suave al aire libre para todos los niveles." },
-      { time: "13:00", title: "Vermú y conservas", place: "Jardín", desc: "Maridaje gallego para abrir el apetito antes de comer." },
-      { time: "19:00", title: "Cata de vinos de la comarca", place: "Bodega", desc: "Cinco referencias de las Rías Baixas guiadas por nuestro sumiller." },
-      { time: "21:30", title: "Cine de verano", place: "Patio", desc: "Un clásico en pantalla grande bajo las estrellas." },
-    ],
-    miercoles: [
-      { time: "09:00", title: "Desayuno de la casa", place: "Comedor", desc: "Zumos naturales, fruta de temporada y café recién hecho." },
-      { time: "11:00", title: "Ruta a pie a la cascada", place: "Punto de encuentro", desc: "Seis kilómetros con guía por los senderos cercanos al hotel." },
-      { time: "16:30", title: "Merienda gallega", place: "Salón", desc: "Café, tarta casera y una buena conversación junto a la chimenea." },
-      { time: "20:30", title: "Noche de tapas", place: "Terraza", desc: "Tapeo libre con una selección de las especialidades de la carta." },
-    ],
-    jueves: [
-      { time: "09:00", title: "Desayuno de la casa", place: "Comedor", desc: "Bufé completo para coger fuerzas." },
-      { time: "12:00", title: "Paseo en bicicleta", place: "Recepción", desc: "Bicicletas gratuitas para recorrer los alrededores del valle." },
-      { time: "17:30", title: "Taller de cocina gallega", place: "Cocina", desc: "Aprende a preparar la empanada y el postre del día con nuestro chef." },
-      { time: "20:00", title: "Música en directo", place: "Terraza", desc: "Un dúo acústico acompaña la puesta de sol." },
-      { time: "21:00", title: "Cena maridada", place: "Comedor", desc: "Cinco platos de la carta con vinos de la tierra." },
-    ],
-    viernes: [
-      { time: "09:00", title: "Desayuno de la casa", place: "Comedor", desc: "El mejor plan para abrir el fin de semana." },
-      { time: "12:30", title: "Cata de quesos gallegos", place: "Bodega", desc: "Quesos de pastoreo con miel y nueces de la zona." },
-      { time: "17:00", title: "Té y lectura", place: "Biblioteca", desc: "Tés e infusiones con pastas caseras en el salón de la chimenea." },
-      { time: "20:30", title: "Cena de temporada", place: "Comedor", desc: "La carta completa, con sugerencia del chef y servicio a la mesa." },
-      { time: "22:30", title: "Observación de estrellas", place: "Pradera", desc: "Con telescopio y guía para descubrir el cielo de Galicia." },
-    ],
     sabado: [
-      { time: "09:30", title: "Desayuno sin prisa", place: "Comedor", desc: "Buffet largo hasta las 11:30 con café, bizcocho y fruta fresca." },
-      { time: "12:00", title: "Picnic en la pradera", place: "Jardines", desc: "Cesta con productos locales para disfrutar a tu aire." },
-      { time: "17:30", title: "Sesión de spa y sauna", place: "Spa", desc: "Circuito de agua, sauna de madera y sala de descanso." },
-      { time: "20:00", title: "Música en directo", place: "Terraza", desc: "Concierto acústico con vistas al atardecer." },
-      { time: "21:00", title: "Cena de gala", place: "Comedor", desc: "Menú especial de sábado con entrante, principal y postre." },
-      { time: "23:00", title: "Copas bajo las estrellas", place: "Patio", desc: "Cócteles de autor y brasas suaves para cerrar la jornada." },
+      { time: "09:30", title: "Llegada, recepción y check-in" },
+      { time: "10:00", title: "Desayuno buffet" },
+      { time: "11:00", title: "Sesión de yoga" },
+      { time: "12:00", title: "Taller de pintura" },
+      { time: "13:30", title: "Tiempo libre" },
+      { time: "14:30", title: "Restaurante a la carta" },
+      { time: "17:00", title: "Taller creativo" },
+      { time: "17:30", title: "Merienda" },
+      { time: "18:00", title: "Spa y tratamientos faciales" },
+      { time: "19:00", title: "Masaje y relajación" },
+      { time: "21:00", title: "Restaurante a la carta" },
+      { time: "22:00", title: "Sesión de cine privado" },
     ],
     domingo: [
-      { time: "10:00", title: "Desayuno tardío", place: "Comedor", desc: "Brunch con tortitas, fruta, embutidos y café de especialidad." },
-      { time: "11:30", title: "Ruta de los faros", place: "Punto de encuentro", desc: "Excursión guiada por la costa, con parada para tomar un café." },
-      { time: "17:00", title: "Té y lectura", place: "Biblioteca", desc: "Últimas horas de calma antes de volver a casa." },
-      { time: "20:30", title: "Cena tranquila", place: "Comedor", desc: "Cena ligera de domingo con lo mejor de la carta." },
+      { time: "09:30", title: "Desayuno buffet" },
+      { time: "10:30", title: "Sesión de yoga" },
+      { time: "11:30", title: "Taller de manualidades" },
+      { time: "13:00", title: "Tiempo libre" },
+      { time: "14:00", title: "Restaurante a la carta" },
+      { time: "15:00", title: "Descanso" },
+      { time: "16:30", title: "Salida hacia los bolos" },
+      { time: "17:00", title: "Partida de bolos" },
+      { time: "18:30", title: "Regreso al hotel (transporte incluido)" },
+      { time: "19:30", title: "Merienda" },
+      { time: "20:00", title: "Tiempo libre y preparativos" },
+      { time: "21:00", title: "Cena sorpresa" },
+      { time: "22:30", title: "Cine o juegos" },
     ],
   };
   const DAY_LABELS = {
@@ -240,8 +222,8 @@
     miercoles: "Miércoles",
     jueves: "Jueves",
     viernes: "Viernes",
-    sabado: "Sábado",
-    domingo: "Domingo",
+    sabado: "Sábado 26 · Bienvenida y relax",
+    domingo: "Domingo 27 · Diversión y sorpresa",
   };
   const DAY_KEYS = ["domingo", "lunes", "martes", "miercoles", "jueves", "viernes", "sabado"];
 
@@ -273,19 +255,26 @@
         top.className = "tl-top";
         const h4 = document.createElement("h4");
         h4.textContent = it.title;
-        const place = document.createElement("span");
-        place.className = "tl-place";
-        place.textContent = it.place;
-        top.append(h4, place);
-        const p = document.createElement("p");
-        p.textContent = it.desc;
-        card.append(top, p);
+        top.append(h4);
+        if (it.place) {
+          const place = document.createElement("span");
+          place.className = "tl-place";
+          place.textContent = it.place;
+          top.append(place);
+        }
+        card.append(top);
+        if (it.desc) {
+          const p = document.createElement("p");
+          p.textContent = it.desc;
+          card.append(p);
+        }
         li.append(time, dot, card);
         list.appendChild(li);
       });
     }
 
-    const today = DAY_KEYS[new Date().getDay()];
+    const todayKey = DAY_KEYS[new Date().getDay()];
+    const today = ACTIVITIES[todayKey] ? todayKey : chips[0].dataset.day;
     let current = today;
     chips.forEach((chip) => {
       chip.classList.toggle("is-active", chip.dataset.day === current);
@@ -614,7 +603,7 @@
       name: "Iago M.",
       place: "A Coruña",
       rating: 5,
-      text: "La cena fue espectacular. El risotto de champiñones y la tarta de queso casera merecen el viaje.",
+      text: "La cena fue espectacular. El risotto de champiñones y el bizcocho de chocolate merecen el viaje.",
     },
     {
       name: "Sophie L.",
