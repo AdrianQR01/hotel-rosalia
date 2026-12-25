@@ -215,9 +215,15 @@
       { time: "21:00", title: "Cena sorpresa" },
       { time: "22:30", title: "Cine o juegos" },
     ],
+    lunes: [
+      { time: "09:30", title: "Desayuno buffet" },
+      { time: "10:30", title: "Mañana libre y últimas actividades" },
+      { time: "11:00", title: "Preparación del equipaje" },
+      { time: "11:30", title: "Check-out y despedida" },
+    ],
   };
   const DAY_LABELS = {
-    lunes: "Lunes",
+    lunes: "Lunes 28 · Despedida",
     martes: "Martes",
     miercoles: "Miércoles",
     jueves: "Jueves",
